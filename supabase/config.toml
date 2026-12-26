@@ -1,0 +1,22 @@
+[metadata]
+disable-defaults = false
+
+[storage "default"]
+max_request_size = 10
+
+[storage "default"].metadata
+  cachecontrol = ""
+  cachecontrolHTML = ""
+  contentdisposition = ""
+  contenttype = ""
+
+[auth]
+default_bearer_expiry = 3600
+default_cookie_expiry = 3600
+session_length = 3600
+jwt_exp = 86400
+autocreate_user = true
+
+[db]
+schema = "public"
+schema_search_path = "public"
