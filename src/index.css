@@ -1,3 +1,13 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+main { max-width: 480px; margin: auto; padding: 16px; }
+form, label { display: grid; gap: 8px; }
+input, select, button { font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #888; }
+button { background: #15803d; color: #fff; border: 0; margin: 8px 0; }
+button:disabled { opacity: .5; }
+progress { width: 100%; accent-color: #15803d; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 16px 0; }
+.grid div { border: 1px solid #888; border-radius: 8px; padding: 8px 2px; text-align: center; font-size: 13px; }
+.grid .done { background: #15803d; color: #fff; }
+.grid .partial { border: 2px solid #d97706; }
+.grid small { display: block; }
+.error { color: #dc2626; }
